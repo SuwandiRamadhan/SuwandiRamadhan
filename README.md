@@ -2,7 +2,7 @@
 
 ![Suwandi Ramadhan](img/github-header-image-2.png)
 
-- 💼 I’m currently working as **IT Implementator**
+- 💼 I’m currently working as **IT Development**
 - 🐍 I’m currently learning **Python Programming for AI** more geared towards NLP
 
 
