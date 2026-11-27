@@ -13,7 +13,7 @@
 
 #### The Skill That I'm Currently Learning
 
-[![My Skills](https://skillicons.dev/icons?i=docker,linux&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=docker,kubernates,linux&theme=light)](https://skillicons.dev)
 <br>
 
 #### Skills Creative
